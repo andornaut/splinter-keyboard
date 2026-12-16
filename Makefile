@@ -2,7 +2,7 @@
 
 NODE_IMAGE := node:$(shell sed 's/^v//' .nvmrc)
 PYTHON_IMAGE := python:$(shell cat .python-version)
-SHELLCHECK_IMAGE := koalaman/shellcheck:v0.11.0
+SHELLCHECK_IMAGE := koalaman/shellcheck:v0.12.0
 
 export NODE_IMAGE PYTHON_IMAGE SHELLCHECK_IMAGE
 export CHECK_TIMEOUT_SECONDS CHECK_MEMORY CHECK_SCRATCH_SIZE CHECK_WORK_SIZE CHECK_TMP_SIZE

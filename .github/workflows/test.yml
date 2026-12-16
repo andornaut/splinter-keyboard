@@ -40,7 +40,7 @@ jobs:
       - name: Set up Docker
         uses: docker/setup-docker-action@v5.7.0
         with:
-          version: v29.9.3
+          version: v29.10.2
       - name: Run test
         shell: bash
         run: |
@@ -64,7 +64,7 @@ jobs:
       - name: Set up Docker
         uses: docker/setup-docker-action@v5.7.0
         with:
-          version: v29.9.3
+          version: v29.10.2
       - name: Run lint
         shell: bash
         run: |
@@ -88,6 +88,6 @@ jobs:
               case "${shell_file}" in node_modules/*|ergogen/*|.husky/*) continue ;; esac
               if [[ -f ${checkout}/${shell_file} && ! -L ${checkout}/${shell_file} ]]; then shell_files+=("${shell_file}"); fi
           done < "${scratch}/shell-files.list"
-          stock_readonly koalaman/shellcheck:v0.11.0 /bin/shellcheck -x -P SCRIPTDIR "${shell_files[@]}" \
+          stock_readonly koalaman/shellcheck:v0.12.0 /bin/shellcheck -x -P SCRIPTDIR "${shell_files[@]}" \
               tests/container/stock tests/container/check-stock tests/container/node tests/container/python
           stock_finish
