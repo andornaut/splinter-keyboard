@@ -11,7 +11,7 @@
     "FIRMWARE": "../qmk_firmware/keyboards/splinter/keyboard.json"
   },
   "dependencies": {
-    "ergogen": "^4.2.1"
+    "ergogen": "^4.3.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
